@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T01",
+    "message": "My attendance is marked absent even though I attended the lecture.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "id": "T02",
+    "message": "Where can I find the updated examination timetable?",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "id": "T03",
+    "message": "My internal marks are missing from the student portal.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "id": "T04",
+    "message": "I need to register for an elective course this semester.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "id": "T05",
+    "message": "I paid tuition fees but need the payment receipt.",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "id": "T06",
+    "message": "How do I apply for a bonafide certificate?",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "id": "T07",
+    "message": "I lost my student ID card. How can I get a replacement?",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "id": "T08",
+    "message": "My scholarship status is not updated in the records.",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "id": "T09",
+    "message": "I cannot log in to the student portal after resetting my password.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "id": "T10",
+    "message": "Campus Wi-Fi is not connecting to my laptop.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "id": "T11",
+    "message": "The lab computer keeps restarting when I open the software.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "id": "T12",
+    "message": "The chemistry laboratory is locked before our practical session.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "id": "T13",
+    "message": "The microscope in biology lab is not working.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "id": "T14",
+    "message": "I need safety goggles and apparatus for tomorrow's experiment.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "id": "T15",
+    "message": "Please tell me the lab access hours this week.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "id": "T16",
+    "message": "There is smoke coming from an electrical socket in the physics lab.",
+    "expected_category": "LABORATORY"
+  }
+]

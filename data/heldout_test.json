@@ -1,0 +1,42 @@
+[
+  {
+    "id": "H01",
+    "message": "My final exam room number is missing from the hall-ticket notice.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "id": "H02",
+    "message": "Can the accounts office issue a duplicate fee challan?",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "id": "H03",
+    "message": "The university login page shows a 503 error.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "id": "H04",
+    "message": "Our electronics lab soldering station is sparking; please help immediately.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "id": "H05",
+    "message": "I need to know when the supplementary exam results will be published.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "id": "H06",
+    "message": "My name is misspelled on the provisional degree certificate.",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "id": "H07",
+    "message": "The printer connected to the department network is offline.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "id": "H08",
+    "message": "Please reserve a chemistry lab bench for our practical tomorrow.",
+    "expected_category": "LABORATORY"
+  }
+]

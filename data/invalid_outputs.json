@@ -1,0 +1,47 @@
+[
+  {
+    "name": "empty_string",
+    "input": "",
+    "expected_error": "Empty response"
+  },
+  {
+    "name": "whitespace_only",
+    "input": "   ",
+    "expected_error": "Empty response"
+  },
+  {
+    "name": "malformed_json",
+    "raw": "{category: ACADEMIC}",
+    "expected_error": "Malformed JSON"
+  },
+  {
+    "name": "invalid_category",
+    "raw": "{\"category\": \"FINANCE\", \"priority\": \"LOW\", \"summary\": \"Fee query\", \"needs_human\": false}",
+    "expected_error": "Invalid category"
+  },
+  {
+    "name": "missing_key",
+    "raw": "{\"category\": \"ACADEMIC\", \"priority\": \"LOW\", \"summary\": \"Exam query\"}",
+    "expected_error": "Schema keys mismatch"
+  },
+  {
+    "name": "extra_key",
+    "raw": "{\"category\": \"ACADEMIC\", \"priority\": \"LOW\", \"summary\": \"Exam query\", \"needs_human\": false, \"ticket_id\": \"123\"}",
+    "expected_error": "Schema keys mismatch"
+  },
+  {
+    "name": "empty_summary",
+    "raw": "{\"category\": \"ACADEMIC\", \"priority\": \"LOW\", \"summary\": \"  \", \"needs_human\": false}",
+    "expected_error": "non-empty string"
+  },
+  {
+    "name": "wrong_boolean_type",
+    "raw": "{\"category\": \"ACADEMIC\", \"priority\": \"LOW\", \"summary\": \"Exam query\", \"needs_human\": \"false\"}",
+    "expected_error": "JSON boolean"
+  },
+  {
+    "name": "markdown_fence",
+    "raw": "```json\n{\"category\":\"ACADEMIC\",\"priority\":\"LOW\",\"summary\":\"Exam query\",\"needs_human\":false}\n```",
+    "expected_error": "Malformed JSON"
+  }
+]
