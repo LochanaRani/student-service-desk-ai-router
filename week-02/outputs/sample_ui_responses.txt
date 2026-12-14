@@ -1,0 +1,14 @@
+Fixture: valid text
+Assistant: The library closes at 5 PM.
+
+Fixture: empty text
+Assistant: The provider returned an empty response. Please try again.
+
+Fixture: provider raises TimeoutError
+Assistant: The request timed out. Please try again.
+
+Fixture: unknown provider
+Configuration error: Unknown provider 'unknown'. Choose: fake, openai, gemini.
+
+Fixture: missing OpenAI credentials
+Configuration error: OPENAI_API_KEY is missing. Add it to your local environment; no network request was made.

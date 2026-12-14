@@ -1,0 +1,13 @@
+test_id,requirement,expected_result,actual_result,status
+T01,Provider selector,Known providers selected explicitly,"fake, openai and gemini adapter selection tests passed",PASS
+T02,Unknown provider,Reject unknown provider,"ValueError raised for unknown provider",PASS
+T03,OpenAI authentication,Missing key fails before network,"Local ProviderError raised; no network call",PASS
+T04,Gemini authentication,Missing key fails before network,"Local ProviderError raised; no network call",PASS
+T05,Valid response,Display normalized text,"Fixture returned expected text",PASS
+T06,Empty response,Show clear UI message,"Empty response fixture returned empty text; UI message is documented but not end-to-end exercised",PARTIAL
+T07,Provider exception,Show safe failure message,"TimeoutError fixture raised as expected; UI message is documented but not end-to-end exercised",PARTIAL
+T08,Conversation isolation,Two sessions remain separate,"Independent histories verified by unit test",PASS
+T09,Streaming chunks,Combine three chunks,"Three chunks combined to Hello world!",PASS
+T10,Interrupted stream,Report incomplete stream,"Partial text retained and incomplete status returned",PASS
+T11,Empty input boundary,Do not send blank CLI prompt,"CLI smoke test displayed the blank-input validation message",PASS
+T12,Empty stream boundary,Handle zero chunks,"Empty stream returned complete empty result",PASS

@@ -1,0 +1,18 @@
+test_retrieving_same_conversation_preserves_history (test_conversations.ConversationTests.test_retrieving_same_conversation_preserves_history) ... ok
+test_two_conversations_remain_separate (test_conversations.ConversationTests.test_two_conversations_remain_separate) ... ok
+test_known_provider_selection (test_providers.ProviderTests.test_known_provider_selection) ... ok
+test_missing_gemini_key_fails_locally (test_providers.ProviderTests.test_missing_gemini_key_fails_locally) ... ok
+test_missing_openai_key_fails_locally (test_providers.ProviderTests.test_missing_openai_key_fails_locally) ... ok
+test_unknown_provider_rejected (test_providers.ProviderTests.test_unknown_provider_rejected) ... ok
+test_empty_text_fixture (test_responses.ResponseTests.test_empty_text_fixture) ... ok
+test_exception_fixture (test_responses.ResponseTests.test_exception_fixture) ... ok
+test_single_item_and_empty_input_boundary (test_responses.ResponseTests.test_single_item_and_empty_input_boundary) ... ok
+test_valid_text_fixture (test_responses.ResponseTests.test_valid_text_fixture) ... ok
+test_empty_stream (test_streaming.StreamingTests.test_empty_stream) ... ok
+test_interrupted_stream_is_reported (test_streaming.StreamingTests.test_interrupted_stream_is_reported) ... ok
+test_three_chunks_are_combined (test_streaming.StreamingTests.test_three_chunks_are_combined) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+OK

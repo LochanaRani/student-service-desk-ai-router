@@ -1,0 +1,5 @@
+{
+  "valid_text": {"provider_output": "The library closes at 5 PM.", "expected_ui": "Display the returned text."},
+  "empty_text": {"provider_output": "", "expected_ui": "The provider returned an empty response. Please try again."},
+  "exception": {"provider_output": "TimeoutError", "expected_ui": "The request timed out. Please try again."}
+}

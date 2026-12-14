@@ -1,0 +1,6 @@
+Week 2 Multi-Provider Chat (type 'exit' to quit)
+Choose provider [fake/openai/gemini]: You: Assistant: Hello! This is a simulated response.
+You: Goodbye!
+Week 2 Multi-Provider Chat (type 'exit' to quit)
+Choose provider [fake/openai/gemini]: You: Please enter a non-empty message.
+You: Goodbye!
